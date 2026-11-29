@@ -1,5 +1,3 @@
-# Vetrivel S — Portfolio
+# Vetrivel Studio Portfolio
 
-Live portfolio: https://vetrivel-studio-portfolio.vercel.app/
-
-Open index.html locally or serve the repository root with a static web server.
+Run `npm ci` and `npm run dev` for local development. Run `npm run build` to produce the static site in `dist/`.
